@@ -1,0 +1,87 @@
+{
+  "ajan": "isitma",
+  "proje": "ornek-bina",
+  "gorev": "GRV-0007",
+  "tarih": "2026-01-15",
+  "_not": "Uydurma örnek projedir; miktarlar ve poz numaraları gerçek değildir.",
+  "kalemler": [
+    {
+      "kod": "ISI-0001",
+      "sistem": "ISI",
+      "kategori": "B",
+      "tanim": "Duvar tipi yoğuşmalı kombi",
+      "teknik_ozellik": "24 kW, doğalgaz yakıtlı",
+      "birim": "adet",
+      "net_miktar": 1,
+      "fire_orani": null,
+      "poz_no": "ORNEK-POZ-101",
+      "marka_model": "Şartname marka listesi md. X.Y: Marka A / Marka B / Marka C",
+      "yontem": "SAYIM_METIN",
+      "kaynak": [{"dokuman": "DOC-0003", "pafta": "M-03", "not": "kazan dairesi, KOMBI bloğu"}],
+      "konum": "Zemin kat, teknik hacim",
+      "durum": "VERIFIED"
+    },
+    {
+      "kod": "ISI-0004",
+      "sistem": "ISI",
+      "kategori": "B",
+      "tanim": "Panel radyatör tip 22",
+      "teknik_ozellik": "H=600 mm, L=1000 mm",
+      "birim": "adet",
+      "net_miktar": 9,
+      "yontem": "DXF",
+      "kaynak": [
+        {"dokuman": "DOC-0004", "pafta": "M-04 / pafta 1", "not": "RAD-22 bloğu, L=100 etiketli: 9 adet"},
+        {"dokuman": "DOC-0010", "sayfa": "s.12", "not": "radyatör listesi ile tutuyor"}
+      ],
+      "konum": "1. kat",
+      "durum": "VERIFIED"
+    },
+    {
+      "kod": "ISI-0011",
+      "sistem": "ISI",
+      "kategori": "A",
+      "tanim": "Isıtma borusu (gidiş)",
+      "teknik_ozellik": "PE-Xa, Ø20x2,0",
+      "birim": "m",
+      "net_miktar": 64.8,
+      "fire_orani": 0.05,
+      "yontem": "DXF",
+      "kaynak": [{"dokuman": "DOC-0004", "pafta": "M-04 / pafta 1", "not": "M-ISITMA-GIDIS katmanı, Ø20 etiketli hatlar"}],
+      "konum": "1. kat",
+      "durum": "PROVISIONAL",
+      "varsayim_ref": "VRS-ISI-01",
+      "guzergah": [
+        {"pafta": "M-04/1", "baslangic": "kolon K1", "bitis": "R-101", "uzunluk_m": 7.4, "kot_m": 2.70, "dusey": false},
+        {"pafta": "M-04/1", "baslangic": "R-101", "bitis": "inis", "uzunluk_m": 2.20, "kot_m": null, "dusey": true}
+      ]
+    },
+    {
+      "kod": "ISI-0019",
+      "sistem": "ISI",
+      "kategori": "D",
+      "tanim": "Otomatik purjör",
+      "birim": "adet",
+      "net_miktar": null,
+      "yontem": "VARSAYIM",
+      "kaynak": [{"dokuman": "DOC-0006", "pafta": "M-06", "not": "kolon şemasında sembol var, adet okunamıyor"}],
+      "durum": "RFI_REQUIRED",
+      "rfi_ref": "RFI-ISI-01"
+    }
+  ],
+  "kayitlar": [],
+  "rfi": [
+    {"id": "RFI-ISI-01", "konu": "Otomatik purjör adedi", "eksik_bilgi": "Kolon şemasında purjör sembolü var, kolon başına mı tek mi belli değil",
+     "boq_etkisi": "ISI-0019 miktarı boş", "oncelik": "düşük", "sistem": "ISI", "pafta": "M-06", "durum": "AÇIK"}
+  ],
+  "varsayimlar": [
+    {"id": "VRS-ISI-01", "konu": "Dağıtım kotu", "varsayim": "Kat içi dağıtım asma tavan içinde (2,70 m), radyatöre düşey iniş",
+     "neden": "Kullanıcı kararı 2026-01-15; projede kot yok", "etkilenen_kalemler": ["ISI-0011", "ISI-0012"], "onayli": false}
+  ],
+  "revizyon_islemleri": [
+    {"ref": "REV-0002", "islendi": "evet", "aciklama": "2. kat toplantı odası +2 radyatör ISI-0006'ya eklendi", "ilgili": ["ISI-0006"]}
+  ],
+  "ogrenilenler": [
+    "Bu çizim ofisinde radyatör boyu blok özniteliğinde değil, yanındaki metin etiketinde (L=100) yazıyor."
+  ]
+}

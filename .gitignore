@@ -1,0 +1,8 @@
+# Proje verisi paylaşılmaz
+projeler/*
+!projeler/README.md
+# Geçici dosyalar
+__pycache__/
+*.pyc
+~$*
+.claude/settings.local.json

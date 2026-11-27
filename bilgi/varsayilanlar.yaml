@@ -1,0 +1,31 @@
+# OFİS VARSAYILANLARI — mekanik
+# onayli: false => yalnız öneri; kullanılırsa kalem PROVISIONAL olur.
+# onayli: true  => kullanıcı onayladı; soru sorulmadan kullanılır (kaynak alanına tarih + proje).
+# Şartname bir değer veriyorsa her zaman şartname geçerlidir.
+# Değerler BOŞ başlar: kullanıcı verdikçe doldurulur. Uydurulmaz.
+surum: 1
+
+fire:
+  boru:          {oran: null, onayli: false, kaynak: ""}
+  ek_parca:      {oran: null, onayli: false, kaynak: ""}
+  izolasyon:     {oran: null, onayli: false, kaynak: ""}
+  kanal_sac:     {oran: null, onayli: false, kaynak: ""}
+  askı_malzeme:  {oran: null, onayli: false, kaynak: ""}
+  cihaz:         {oran: 0.0,  onayli: false, kaynak: "cihazlara fire uygulanmaz (öneri)"}
+
+aski_araliklari_m:      # şartnamede yoksa; malzeme ve çap bazında doldurulur
+  celik_boru:   {}
+  pp_r_boru:    {}
+  bakir_boru:   {}
+  kanal:        {}
+
+ticari_boylar_m:
+  celik_boru:   {deger: null, onayli: false}
+  pp_r_boru:    {deger: null, onayli: false}
+  pvc_boru:     {deger: null, onayli: false}
+
+denetim:
+  sayim_tolerans_yuzde:   {deger: 2, onayli: false}
+  uzunluk_tolerans_yuzde: {deger: 5, onayli: false}
+  yeniden_sayim_kapsami:  {deger: "her sistemde en büyük 5 kalem + kalanların %10'u (en az 3)", onayli: false}
+  ajan_basina_azami_pafta: {deger: 15, onayli: false, aciklama: "üstündeyse iş kat/zon bazında bölünür"}
